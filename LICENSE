@@ -39,9 +39,10 @@ full terms.
   Obsidian; a standalone application or online service that competes with a
   Licensor offering is equally covered.
 - "Pro Features" — the optional extras of the Software that the Licensor
-  designates as requiring a valid Pro license key (cosmetic additions and
-  removal of the in-app reminder; the core Software is free and fully
-  functional within the limits of §2.2).
+  designates as requiring a valid Pro license key (at present, the
+  Software's own agent terminals and the seeding, de-seeding and
+  reactivating of memory corals, as listed in the Software's documentation;
+  the core Software is free and fully functional within the limits of §2.2).
 - "Attribution Notice" — the statement: "Based on Liefwork
   (https://liefwork.com), © Pavlos Zafiropoulos, used under the Liefwork
   Source-Available License (https://liefwork.com/obsidian-plugin/license)."
@@ -94,8 +95,8 @@ purchase (a fixed-price sale of a digital good — see the EULA). Bypassing,
 disabling, circumventing, or assisting others to circumvent the license-key
 gate is prohibited. It is likewise prohibited to modify the Software — or
 to procure, distribute, or install a modification — so as to enable any Pro
-Feature, or to remove or suppress the in-app reminder, without a valid key,
-whether or not the license-key gate itself is altered.
+Feature without a valid key, whether or not the license-key gate itself is
+altered.
 
 4. Restrictions (Non-Compete)
 Without a separate written commercial license from the Licensor, you may NOT:
